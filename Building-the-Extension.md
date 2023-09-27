@@ -10,7 +10,7 @@ echo Add "C:\Program Files\nodejs" to your path and start a new terminal
 
 Install `npm` on Ubuntu/Debian
 ```
-apt install nodejs
+sudo apt install nodejs
 ```
 
 Install `vsce`
