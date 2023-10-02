@@ -27,7 +27,7 @@ make
 or
 ```
 npm install
-vsce package -o understand.vsix --baseContentUrl https://raw.githubusercontent.com/stinb/UserverVscode/main/res/
+vsce package -o understand.vsix
 ```
 
 ### Continuously build the debug version when source files change
