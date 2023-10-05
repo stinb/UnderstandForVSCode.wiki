@@ -5,7 +5,7 @@ make install
 ```
 or
 ```
-code --install-extension understaand.vsix
+code --install-extension understand.vsix
 ```
 
 ### Install in GUI without the Marketplace
