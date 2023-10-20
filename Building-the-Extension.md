@@ -5,7 +5,7 @@ TLDR: Install `npm` and `vsce`
 Install `npm` on Windows
 ```
 winget install Node.js
-echo Add "C:\Program Files\nodejs" to your path and start a new terminal
+echo Add "C:\Program Files\nodejs" to your path and restart your terminal program
 ```
 
 Install `npm` on Ubuntu/Debian
