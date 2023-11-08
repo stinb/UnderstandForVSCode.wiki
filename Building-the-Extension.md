@@ -1,6 +1,6 @@
 ## Setup for Building
 
-TLDR: Install `npm` and `vsce`
+TLDR: Install `npm`
 
 Install `npm` on Windows
 ```
@@ -11,11 +11,6 @@ echo Add "C:\Program Files\nodejs" to your path and restart your terminal progra
 Install `npm` on Ubuntu/Debian
 ```
 sudo apt install nodejs
-```
-
-Install `vsce`
-```
-npm install -g @vscode/vsce
 ```
 
 ## Building
