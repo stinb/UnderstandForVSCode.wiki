@@ -22,7 +22,7 @@ make
 or
 ```
 npm install
-node_modules/typescript/bin/tsc && node_modules/@vscode/vsce/vsce package -o understand.vsix
+node_modules/typescript/bin/tsc && node_modules/@vscode/vsce/vsce package -o $(OUTPUT) --baseImagesUrl https://raw.githubusercontent.com/stinb/UserverVscode/main/
 ```
 
 ### Continuously build the debug version when source files change
