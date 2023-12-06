@@ -25,6 +25,8 @@ npm install
 node node_modules/typescript/bin/tsc && node node_modules/@vscode/vsce/vsce package -o understand.vsix --baseImagesUrl https://raw.githubusercontent.com/stinb/UserverVscode/main/
 ```
 
+Building results in a [.vsix file](https://learn.microsoft.com/en-us/visualstudio/extensibility/anatomy-of-a-vsix-package) which is basically JavaScript and a few other files archived, and the .zip file is renamed as .vsix.
+
 ### Continuously build the debug version when source files change
 ```
 make watch
