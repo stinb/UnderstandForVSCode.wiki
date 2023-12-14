@@ -15,7 +15,13 @@ sudo apt install nodejs
 
 ## Building
 
-### Build the release version
+### Prepare for build
+
+1. Edit package.json by changing the version
+1. Edit CHANGELOG.md by adding an entry
+
+### Build the release
+
 ```
 make
 ```
