@@ -1,4 +1,4 @@
-If you're new to VS Code, like a tester, I highly recommend that you change the following settings under the "User". Click [here](https://code.visualstudio.com/docs/getstarted/settings#_settings-editor) to find the settings UI.
+If you're new to VS Code, like a tester, I highly recommend that you change the following settings. This will be under the "User" section not "Workspace" or "Folder." Click [here](https://code.visualstudio.com/docs/getstarted/settings#_settings-editor) to find the settings UI.
 
 - Set `task.allowAutomaticTasks` to "off" to turn off arbitrary code execution.
 - Uncheck `task.allowAutomaticTasks` to disable the intrusive popup about trust.
