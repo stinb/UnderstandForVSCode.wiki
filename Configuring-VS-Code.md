@@ -1,0 +1,7 @@
+If you're new to VS Code, like a tester, I highly recommend that you change the following settings under the "User". Click [here](https://code.visualstudio.com/docs/getstarted/settings#_settings-editor) to find the settings UI.
+
+- Set `task.allowAutomaticTasks` to "off" to turn off arbitrary code execution.
+- Uncheck `task.allowAutomaticTasks` to disable the intrusive popup about trust.
+- Remember to never open a _.code-workspace_ file that you didn't create, because it can enable the `task.allowAutomaticTasks` setting and execute arbitrary code. You can freely open any normal folders and files in the editor because folder settings can't enable `task.allowAutomaticTasks`.
+
+For more information, read about the trust feature [here](https://code.visualstudio.com/docs/editor/workspace-trust).
