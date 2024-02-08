@@ -11,7 +11,7 @@ code --install-extension understand.vsix
 ### Install in GUI without the Marketplace
 
 1. Open VS Code
-2. If you haven't already, consider fixing [a big VS Code annoyance](https://github.com/stinb/UnderstandForVSCode/wiki/Configuring-VS-Code)
+2. If you haven't already, consider [configuring VS Code to fix a great annoyance](https://github.com/stinb/UnderstandForVSCode/wiki/Configuring-VS-Code)
 3. Extensions > (3 Dot Menu) > Install from VSIX...
 
 ### Install in GUI with the Marketplace
