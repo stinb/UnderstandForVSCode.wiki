@@ -28,7 +28,7 @@ make
 or
 ```
 npm install
-node node_modules/typescript/bin/tsc && node node_modules/@vscode/vsce/vsce package -o understand.vsix --baseImagesUrl https://raw.githubusercontent.com/stinb/UserverVscode/main/
+node node_modules/typescript/bin/tsc && node node_modules/@vscode/vsce/vsce package -o understand.vsix
 ```
 
 Building results in a [.vsix file](https://learn.microsoft.com/en-us/visualstudio/extensibility/anatomy-of-a-vsix-package) which is basically JavaScript and a few other files archived, and the .zip file is renamed as .vsix.
