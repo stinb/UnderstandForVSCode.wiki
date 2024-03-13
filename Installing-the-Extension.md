@@ -1,13 +1,3 @@
-### Install in CLI
-
-```
-make install
-```
-or
-```
-code --install-extension understand.vsix
-```
-
 ### Install in GUI with the Marketplace
 
 1. Open the [extensions sidebar](https://code.visualstudio.com/docs/editor/extension-marketplace)
@@ -19,5 +9,14 @@ code --install-extension understand.vsix
 1. Open VS Code
 3. Extensions > (3 Dot Menu) > Install from VSIX...
 
+### Install in CLI
+
+```
+make install
+```
+or
+```
+code --install-extension understand.vsix
+```
 
 ### [VSIX File Installation Documentation](https://code.visualstudio.com/docs/editor/extension-marketplace#_install-from-a-vsix)
