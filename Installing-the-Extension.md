@@ -16,6 +16,8 @@ code --install-extension understand.vsix
 
 ### Install in GUI with the Marketplace
 
-1. (This is only possible once we publish the extension.)
+1. Open the [extensions sidebar](https://code.visualstudio.com/docs/editor/extension-marketplace)
+2. Search for `scitools.understand`
+3. Click "Install"
 
 ### [CLI/GUI Installation Documentation](https://code.visualstudio.com/docs/editor/extension-marketplace#_install-from-a-vsix)
