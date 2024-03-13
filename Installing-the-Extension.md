@@ -20,4 +20,4 @@ code --install-extension understand.vsix
 3. Extensions > (3 Dot Menu) > Install from VSIX...
 
 
-### [CLI/GUI Installation Documentation](https://code.visualstudio.com/docs/editor/extension-marketplace#_install-from-a-vsix)
+### [VSIX File Installation Documentation](https://code.visualstudio.com/docs/editor/extension-marketplace#_install-from-a-vsix)
