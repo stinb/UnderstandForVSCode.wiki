@@ -32,7 +32,6 @@ node node_modules/typescript/bin/tsc
 node_modules/esbuild/bin/esbuild ./src/main.ts --bundle --outfile=extension.js --external:vscode --format=cjs --platform=node --minify
 node node_modules/@vscode/vsce/vsce package -o understand.vsix
 ```
-```
 
 Building results in a [.vsix file](https://learn.microsoft.com/en-us/visualstudio/extensibility/anatomy-of-a-vsix-package) which is basically JavaScript and a few other files archived, and the .zip file is renamed as .vsix.
 
