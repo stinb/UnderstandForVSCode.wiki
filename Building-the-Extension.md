@@ -1,26 +1,19 @@
 ## Setup for Building
 
-TLDR: Install `npm`
+TLDR: Install [Node.js](https://nodejs.org/en/)
 
-Install `npm` on Windows
+Install `node` and `npm` on Windows
 ```
 winget install Node.js
 echo Add "C:\Program Files\nodejs" to your path and restart your terminal program
 ```
 
-Install `npm` on Ubuntu/Debian
+Install `node` and `npm` on Ubuntu/Debian
 ```
 sudo apt install nodejs
 ```
 
 ## Building
-
-### Prepare for build
-
-1. Edit package.json by changing the version
-1. Edit CHANGELOG.md by adding an entry
-
-### Build the release
 
 ```
 make
@@ -28,7 +21,9 @@ make
 or
 ```
 npm install
-node node_modules/typescript/bin/tsc && node node_modules/@vscode/vsce/vsce package -o understand.vsix
+node node_modules/typescript/bin/tsc
+node node_modules/esbuild/bin/esbuild ./src/main.ts --bundle --outfile=extension.js --external:vscode --format=cjs --platform=node --minify
+node node_modules/@vscode/vsce/vsce package -o understand.vsix
 ```
 
 Building results in a [.vsix file](https://learn.microsoft.com/en-us/visualstudio/extensibility/anatomy-of-a-vsix-package) which is basically JavaScript and a few other files archived, and the .zip file is renamed as .vsix.
@@ -39,5 +34,7 @@ make watch
 ```
 or
 ```
-npm run esbuild-watch
+node node_modules/esbuild/bin/esbuild ./src/main.ts --bundle --outfile=extension.js --external:vscode --format=cjs --platform=node --minify --watch
 ```
+
+## [Installing](https://code.visualstudio.com/docs/configure/extensions/extension-marketplace#_install-from-a-vsix)
