@@ -18,12 +18,20 @@ sudo apt install nodejs
 ```
 make
 ```
-or
+or on Windows
 ```
 npm install
 node node_modules/typescript/bin/tsc
 node node_modules/esbuild/bin/esbuild ./src/main.ts --bundle --outfile=extension.js --external:vscode --format=cjs --platform=node --minify
 node node_modules/@vscode/vsce/vsce package -o understand.vsix
+```
+or on Non-Windows
+```
+npm install
+node node_modules/typescript/bin/tsc
+node_modules/esbuild/bin/esbuild ./src/main.ts --bundle --outfile=extension.js --external:vscode --format=cjs --platform=node --minify
+node node_modules/@vscode/vsce/vsce package -o understand.vsix
+```
 ```
 
 Building results in a [.vsix file](https://learn.microsoft.com/en-us/visualstudio/extensibility/anatomy-of-a-vsix-package) which is basically JavaScript and a few other files archived, and the .zip file is renamed as .vsix.
@@ -32,9 +40,13 @@ Building results in a [.vsix file](https://learn.microsoft.com/en-us/visualstudi
 ```
 make watch
 ```
-or
+or on Windows
 ```
 node node_modules/esbuild/bin/esbuild ./src/main.ts --bundle --outfile=extension.js --external:vscode --format=cjs --platform=node --minify --watch
+```
+or on Non-Windows
+```
+node_modules/esbuild/bin/esbuild ./src/main.ts --bundle --outfile=extension.js --external:vscode --format=cjs --platform=node --minify --watch
 ```
 
 ## [Installing](https://github.com/stinb/UnderstandForVSCode/wiki/Installing-the-Extension)
