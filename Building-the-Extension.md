@@ -37,4 +37,4 @@ or
 node node_modules/esbuild/bin/esbuild ./src/main.ts --bundle --outfile=extension.js --external:vscode --format=cjs --platform=node --minify --watch
 ```
 
-## [Installing](https://code.visualstudio.com/docs/configure/extensions/extension-marketplace#_install-from-a-vsix)
+## [Installing](https://github.com/stinb/UnderstandForVSCode/wiki/Installing-the-Extension)
