@@ -20,14 +20,14 @@ make
 ```
 or on Windows
 ```
-npm install
+npm install --ignore-scripts
 node node_modules/typescript/bin/tsc
 node node_modules/esbuild/bin/esbuild ./src/main.ts --bundle --outfile=extension.js --external:vscode --format=cjs --platform=node --minify
 node node_modules/@vscode/vsce/vsce package -o understand.vsix
 ```
 or on Non-Windows
 ```
-npm install
+npm install --ignore-scripts
 node node_modules/typescript/bin/tsc
 node_modules/esbuild/bin/esbuild ./src/main.ts --bundle --outfile=extension.js --external:vscode --format=cjs --platform=node --minify
 node node_modules/@vscode/vsce/vsce package -o understand.vsix
