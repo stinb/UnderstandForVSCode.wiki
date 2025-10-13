@@ -1,3 +1,7 @@
+### Note
+
+If you install it while using it, you must restart the extensions.
+
 ### Install in GUI with the Marketplace
 
 1. Open the [extensions sidebar](https://code.visualstudio.com/docs/editor/extension-marketplace)
