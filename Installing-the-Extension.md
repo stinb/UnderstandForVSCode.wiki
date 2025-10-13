@@ -12,12 +12,6 @@
 ### Install in CLI
 
 ```sh
-# (in the UnderstandForVSCode folder)
-make install
-```
-or
-```sh
-# (after downloading the .vsix file or making it in the UnderstandForVSCode folder)
 code --install-extension understand.vsix
 ```
 
