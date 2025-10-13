@@ -40,6 +40,8 @@ make watch
 
 ## Installing
 
+If you install it while using it, you must restart the extensions.
+
 ```
 npm run install
 ```
