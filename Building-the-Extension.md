@@ -38,4 +38,18 @@ or
 make watch
 ```
 
-## [Installing](https://github.com/stinb/UnderstandForVSCode/wiki/Installing-the-Extension)
+## Installing
+
+```
+npm run install
+```
+
+or
+
+```
+make install
+```
+
+or
+
+[Installing the Extension](https://github.com/stinb/UnderstandForVSCode/wiki/Installing-the-Extension)
