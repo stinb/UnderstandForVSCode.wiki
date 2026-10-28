@@ -1,0 +1,92 @@
+This page tours everything Understand for VS Code does. The features are grouped by what you're trying to get done. A 🔑 marks a feature that needs a particular license. See [Licensing and Features](Licensing-and-Features) for the details.
+
+Every command starts with **Understand:** in the Command Palette. You'll also find most of them in the right-click menus and in the **Understand** view in the Activity Bar.
+
+---
+
+## Navigate your code
+
+![Peeking at every reference to a function](images/references.png)
+
+You can move through a large or unfamiliar codebase using *Understand*'s resolved references. These are not text matches.
+
+* **Go to and peek at** definitions, declarations, type definitions, implementations and references.
+* **The References view** lists everything that refers to an entity. You can pin entities and dismiss the ones you've finished with.
+* **Hover** over a name to see its type, its value and its parameters. You can change what the hover says for each kind of entity.
+* **File badges** in the Explorer and on editor tabs show which files are analyzed, which need analysis, and which ones CodeCheck skips.
+![A hover with the declaration, its comment and its AI overview](images/hover.png)
+
+* **17+ languages** are supported, including C/C++, C#, Java, Python, Ada, Fortran, JOVIAL, Pascal, VHDL, Visual Basic and the web languages.
+
+## Visualize with graphs
+
+You can open *Understand*'s interactive graphs in an editor tab, next to your code.
+
+![A control flow graph with its toolbar and options](images/graph-control-flow.png)
+
+* **Entity graphs** show what the entity under your cursor calls, includes, inherits or depends on. Every license includes call trees and control flow. Butterflies, dependencies, UML class diagrams and the other graphs need GUI Access 🔑.
+* **Project and architecture graphs** 🔑 show the shape of the whole system. You can drag entities between architectures, just as you can in *Understand*.
+* **The Metrics Treemap** 🔑 draws the project's files, classes or functions sized and colored by any two metrics.
+* **Plugin graphs** 🔑 are the graph plugins that you've turned on in *Understand*. They appear in VS Code too.
+* **Explore the graph:** you can pan, zoom, search and select. You can expand or hide edges, highlight paths, and use the mini-map and the legend. Undo and Redo work too.
+* **Make the graph yours:** you can choose variants and options, and you can restyle the nodes and edges from the legend. Themes are shared with *Understand*.
+* **Keep and share graphs:** you can save a graph's state to come back to later. You can also save the graph as PNG, JPG, SVG, Visio, DOT or PlantUML, copy it to the clipboard, or print it.
+* **Sync** keeps an open graph following the entity under your cursor.
+
+![A UML class diagram for one folder of the project](images/graph-uml.png)
+
+![The Metrics Treemap: files sized by lines and colored by complexity](images/treemap.png)
+
+## Check against standards
+
+![A CodeCheck violation in the editor, with its description and fixes, and the Violations view](images/violations.png)
+
+You can see problems as you write code: the errors and warnings that analysis finds, and the violations from the same CodeCheck configurations that your team runs in *Understand*. Analysis errors and warnings come with every license. CodeCheck violations need CodeCheck 🔑.
+
+* **Problems appear where you work:** in the editor, in the Problems panel and in the Explorer. Each one has the severity that its check sets.
+* **The Violations view** has two sections. **Analysis** lists the analysis errors and warnings. **CodeCheck** lists every violation that the background checks found. You can group each section by file, check, severity or entity, and you can filter them to the current file.
+* **Act on a violation:** you can read the check's full description, apply a quick fix where one exists, or ignore the violation with a reason that your team can review.
+* **Standards** include MISRA, AUTOSAR, CERT and others, plus your own custom checks.
+* **Keep checks out** of third-party or generated code by excluding a file or folder from CodeCheck.
+* **Configuration cards** show how each configuration runs and which checks it includes.
+
+## Measure with metrics
+
+<img src="images/views.png" alt="The Understand views: AI Overview, Graphs, Metrics and References for the function under the cursor" align="right" width="260">
+
+* **The Metrics view** 🔑 shows the metrics for the current file, class or function as you move through the code.
+* You choose which metrics to show. Git history metrics are off by default so that large repositories stay fast.
+* You can copy a metric's name and value, or its API name for use in scripts.
+
+## Annotate your code
+
+You can capture what you know about your code, right next to it.
+
+![An annotation open beside the line it belongs to, and the Annotations view](images/annotations.png)
+
+* **Annotate a line, an entity or an architecture node.** Annotations are marked in the gutter and on the scrollbar.
+* **Templates** give annotations structured fields. You can also attach files to an annotation.
+* **The Annotations view** lists every annotation in the project. It can show you the ones that are missing a required field.
+* Annotations are shared with *Understand* and with your team.
+
+## Ask AI
+
+* **AI Overview** 🔑 explains the entity under your cursor in plain language.
+* **Chat** about your code with the AI provider that you choose. You can save the chat or copy it.
+
+## Analyze automatically
+
+![Analysis progress in the status bar](images/analysis.png)
+
+* The project is analyzed when you open it and again whenever you save, create or delete a file. You can turn this off and analyze when you choose instead.
+* You can analyze everything, only the files that changed, or only the current file.
+* The status bar shows the progress of an analysis, and the state of the current file between analyses.
+
+## Work alongside Understand
+
+![Understand](https://raw.githubusercontent.com/stinb/UnderstandForVSCode/main/res/screenshotUnderstand.png)
+
+* **Explore in Understand** opens the current file in *Understand*. Use it for the full set of graphs, reports, metrics and the API.
+* **Shared project:** both tools read the same database, so they agree on references, violations, annotations and graph settings.
+* **API Info view** 🔑 shows the current entity the way the [Python API](https://docs.scitools.com/manuals/python/) reads it. It helps when you write scripts and plugins.
+* **Containers and devcontainers:** you can give the extension a license code in its settings. It is released when the server stops.
