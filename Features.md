@@ -1,4 +1,4 @@
-This page tours everything Understand for VS Code does. The features are grouped by what you're trying to get done. A 🔑 marks a feature that needs a particular license. See [Licensing and Features](Licensing-and-Features) for the details.
+This page tours everything Understand for VS Code does. The features are grouped by what you're trying to get done. A <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> marks a feature that needs a particular license. See [Licensing and Features](Licensing-and-Features) for the details.
 
 Every command starts with **Understand:** in the Command Palette. You'll also find most of them in the right-click menus and in the **Understand** view in the Activity Bar.
 
@@ -24,10 +24,10 @@ You can open *Understand*'s interactive graphs in an editor tab, next to your co
 
 ![A control flow graph with its toolbar and options](images/graph-control-flow.png)
 
-* **Entity graphs** show what the entity under your cursor calls, includes, inherits or depends on. Every license includes call trees and control flow. Butterflies, dependencies, UML class diagrams and the other graphs need GUI Access 🔑.
-* **Project and architecture graphs** 🔑 show the shape of the whole system. You can drag entities between architectures, just as you can in *Understand*.
-* **The Metrics Treemap** 🔑 draws the project's files, classes or functions sized and colored by any two metrics.
-* **Plugin graphs** 🔑 are the graph plugins that you've turned on in *Understand*. They appear in VS Code too.
+* **Entity graphs** show what the entity under your cursor calls, includes, inherits or depends on. Every license includes call trees and control flow. Butterflies, dependencies, UML class diagrams and the other graphs need GUI Access <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature">.
+* **Project and architecture graphs** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> show the shape of the whole system. You can drag entities between architectures, just as you can in *Understand*.
+* **The Metrics Treemap** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> draws the project's files, classes or functions sized and colored by any two metrics.
+* **Plugin graphs** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> are the graph plugins that you've turned on in *Understand*. They appear in VS Code too.
 * **Explore the graph:** you can pan, zoom, search and select. You can expand or hide edges, highlight paths, and use the mini-map and the legend. Undo and Redo work too.
 * **Make the graph yours:** you can choose variants and options, and you can restyle the nodes and edges from the legend. Themes are shared with *Understand*.
 * **Keep and share graphs:** you can save a graph's state to come back to later. You can also save the graph as PNG, JPG, SVG, Visio, DOT or PlantUML, copy it to the clipboard, or print it.
@@ -50,7 +50,7 @@ You can open *Understand*'s interactive graphs in an editor tab, next to your co
 
 ![A CodeCheck violation in the editor, with its description and fixes, and the Violations view](images/violations.png)
 
-You can see problems as you write code: the errors and warnings that analysis finds, and the violations from the same CodeCheck configurations that your team runs in *Understand*. Analysis errors and warnings come with every license. CodeCheck violations need CodeCheck 🔑.
+You can see problems as you write code: the errors and warnings that analysis finds, and the violations from the same CodeCheck configurations that your team runs in *Understand*. Analysis errors and warnings come with every license. CodeCheck violations need CodeCheck <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature">.
 
 * **Problems appear where you work:** in the editor, in the Problems panel and in the Explorer. Each one has the severity that its check sets.
 * **The Violations view** has two sections. **Analysis** lists the analysis errors and warnings. **CodeCheck** lists every violation that the background checks found. You can group each section by file, check, severity or entity, and you can filter them to the current file.
@@ -61,7 +61,7 @@ You can see problems as you write code: the errors and warnings that analysis fi
 
 ## Measure with metrics
 
-* **The Metrics view** 🔑 shows the metrics for the current file, class or function as you move through the code.
+* **The Metrics view** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> shows the metrics for the current file, class or function as you move through the code.
 * You choose which metrics to show. Git history metrics are off by default so that large repositories stay fast.
 * You can copy a metric's name and value, or its API name for use in scripts.
 
@@ -80,7 +80,7 @@ You can capture what you know about your code, right next to it.
 
 ## Ask AI
 
-* **AI Overview** 🔑 explains the entity under your cursor in plain language.
+* **AI Overview** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> explains the entity under your cursor in plain language.
 * **Chat** about your code with the AI provider that you choose. You can save the chat or copy it.
 
 ## Analyze automatically
@@ -97,5 +97,5 @@ You can capture what you know about your code, right next to it.
 
 * **Explore in Understand** opens the current file in *Understand*. Use it for the full set of graphs, reports, metrics and the API.
 * **Shared project:** both tools read the same database, so they agree on references, violations, annotations and graph settings.
-* **API Info view** 🔑 shows the current entity the way the [Python API](https://docs.scitools.com/manuals/python/) reads it. It helps when you write scripts and plugins.
+* **API Info view** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> shows the current entity the way the [Python API](https://docs.scitools.com/manuals/python/) reads it. It helps when you write scripts and plugins.
 * **Containers and devcontainers:** you can give the extension a license code in its settings. It is released when the server stops.
