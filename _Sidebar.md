@@ -3,6 +3,7 @@
 **Using the extension**
 * [Features](Features)
 * [Licensing and Features](Licensing-and-Features)
+* [Settings](Settings)
 * [Installing the Extension](Installing-the-Extension)
 * [FAQ](FAQ)
 * [Release notes](https://github.com/stinb/UnderstandForVSCode/blob/main/CHANGELOG.md)

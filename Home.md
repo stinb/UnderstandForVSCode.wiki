@@ -28,10 +28,17 @@ See **[Features](Features)** for the full tour.
 
 The extension needs an *Understand* license. Which views you see depends on what your license includes. See **[Licensing and Features](Licensing-and-Features)**.
 
+## Requirements
+
+* Windows 10 or later, macOS 14 or later, or Linux
+* *Understand*, installed on the same machine
+* An *Understand* license that includes VS Code
+
 ## More
 
 * **[Features](Features)**: everything the extension does.
 * **[Licensing and Features](Licensing-and-Features)**: which feature needs which license.
+* **[Settings](Settings)**: every setting and what it does.
 * **[FAQ](FAQ)**: common questions and fixes.
 * **[Release notes](https://github.com/stinb/UnderstandForVSCode/blob/main/CHANGELOG.md)**: what changed in each version.
 * **[Supported languages](https://support.scitools.com/support/solutions/articles/70000582794-supported-languages)**

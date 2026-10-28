@@ -9,9 +9,11 @@ If you install it while using it, you must restart the extensions.
 3. Click "Install"
 
 ### Install in GUI without the Marketplace
-1. Download the plugin VSIX fle from [from here.](https://github.com/stinb/UnderstandForVSCode/releases)
-1. Open VS Code
+1. Download the plugin VSIX file [from the releases page](https://github.com/stinb/UnderstandForVSCode/releases)
+2. Open VS Code
 3. Extensions > (3 Dot Menu) > Install from VSIX...
+
+The releases page can lag behind the Marketplace. The Marketplace always has the newest version.
 
 ### Install in CLI
 

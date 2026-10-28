@@ -32,6 +32,15 @@ You can open *Understand*'s interactive graphs in an editor tab, next to your co
 * **Make the graph yours:** you can choose variants and options, and you can restyle the nodes and edges from the legend. Themes are shared with *Understand*.
 * **Keep and share graphs:** you can save a graph's state to come back to later. You can also save the graph as PNG, JPG, SVG, Visio, DOT or PlantUML, copy it to the clipboard, or print it.
 * **Sync** keeps an open graph following the entity under your cursor.
+* **Whole-project graphs ask first.** A graph on the root of an architecture covers the whole project and can take minutes, so VS Code asks before it draws one. A sub-architecture draws in seconds.
+* **Keyboard shortcuts in a graph tab:**
+
+  | Keys (Windows and Linux) | Keys (macOS) | Action |
+  |---|---|---|
+  | Ctrl+= / Ctrl+- | Cmd+= / Cmd+- | Zoom in / out |
+  | Ctrl+S | Cmd+S | Save the graph as an image or file |
+  | Ctrl+C | Cmd+C | Copy the graph image |
+  | Ctrl+Shift+F | Cmd+Shift+F | Find the previous match |
 
 ![A UML class diagram for one folder of the project](images/graph-uml.png)
 
