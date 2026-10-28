@@ -2,7 +2,7 @@
 
 ![Understand for VS Code: the source, a control flow graph, and the AI Overview, Graphs, Metrics and References views](images/hero.png)
 
-▶️ **[Watch the extension in action](https://youtu.be/4Unt2SXtkrE)** (video)
+▶️ **[Getting started video](https://youtu.be/4Unt2SXtkrE)** (2024): install, set up and navigate
 
 The extension connects to *Understand*'s language server, which reads the same project database that *Understand* uses. Graphs, violations, annotations and themes are shared between the two. A change you make in one shows up in the other.
 
