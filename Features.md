@@ -52,11 +52,11 @@ You can see problems as you write code: the errors and warnings that analysis fi
 
 ## Measure with metrics
 
-<img src="images/views.png" alt="The Understand views: AI Overview, Graphs, Metrics and References for the function under the cursor" align="right" width="260">
-
 * **The Metrics view** 🔑 shows the metrics for the current file, class or function as you move through the code.
 * You choose which metrics to show. Git history metrics are off by default so that large repositories stay fast.
 * You can copy a metric's name and value, or its API name for use in scripts.
+
+![The Metrics view for the function under the cursor](images/metrics.png)
 
 ## Annotate your code
 
