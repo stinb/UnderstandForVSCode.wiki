@@ -4,13 +4,13 @@ TLDR: Install [Node.js](https://nodejs.org/en/) and optionally Make
 
 Install `node` and `npm` on Windows
 ```
-winget install Node.js
+winget install --id OpenJS.NodeJS.LTS
 echo Add "C:\Program Files\nodejs" to your path and restart your terminal program
 ```
 
 Install `node` and `npm` on Ubuntu/Debian
 ```
-sudo apt install nodejs
+sudo apt install nodejs npm
 ```
 
 ## Building
@@ -25,9 +25,13 @@ or
 make
 ```
 
-Building results in a [.vsix file](https://learn.microsoft.com/en-us/visualstudio/extensibility/anatomy-of-a-vsix-package) which is basically JavaScript and a few other files archived, and the .zip file is renamed as .vsix.
+`make` doesn't rebuild the graph view (`res/views/graph.js`), so use `npm run build` after you change `src/graphView/`.
 
-### Continuously build the debug version when source files change
+Building results in a [.vsix file](https://code.visualstudio.com/api/working-with-extensions/publishing-extension), which is a zip archive of the bundled JavaScript and a few other files.
+
+### Rebuild `extension.js` whenever a source file changes
+
+Run `npm install` first.
 ```
 npm run watch
 ```

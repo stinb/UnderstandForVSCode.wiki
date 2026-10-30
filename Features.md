@@ -11,8 +11,8 @@ Every command starts with **Understand:** in the Command Palette. You'll also fi
 You can move through a large or unfamiliar codebase using *Understand*'s resolved references. These are not text matches.
 
 * **Go to and peek at** definitions, declarations, type definitions, implementations and references.
-* **The References view** lists everything that refers to an entity. You can pin entities and dismiss the ones you've finished with.
-* **Hover** over a name to see its type, its value and its parameters. You can change what the hover says for each kind of entity.
+* **The References view** lists everything that refers to the entity under your cursor. You can pin entities to keep them in the view and dismiss the ones you've finished with. For a heavily used entity, each file shows how many references it has and lists them when you expand it *(next release)*.
+* **Hover** over a name to see its declaration, its comments and its annotations. You can change the declaration part for each kind of entity.
 * **File badges** in the Explorer and on editor tabs show which files are analyzed, which need analysis, and which ones CodeCheck skips.
 ![A hover with the declaration, its comment and its AI overview](images/hover.png)
 
@@ -25,14 +25,14 @@ You can open *Understand*'s interactive graphs in an editor tab, next to your co
 ![A control flow graph with its toolbar and options](images/graph-control-flow.png)
 
 * **Entity graphs** show what the entity under your cursor calls, includes, inherits or depends on. Every license includes call trees and control flow. Butterflies, dependencies, UML class diagrams and the other graphs need GUI Access <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature">.
-* **Project and architecture graphs** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> show the shape of the whole system. You can drag entities between architectures, just as you can in *Understand*.
+* **Project and architecture graphs** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> show the shape of the whole system. To change an architecture, use *Understand*.
 * **The Metrics Treemap** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> draws the project's files, classes or functions sized and colored by any two metrics.
 * **Plugin graphs** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> are the graph plugins that you've turned on in *Understand*. They appear in VS Code too.
 * **Explore the graph:** you can pan, zoom, search and select. You can expand or hide edges, highlight paths, and use the mini-map and the legend. Undo and Redo work too.
 * **Make the graph yours:** you can choose variants and options, and you can restyle the nodes and edges from the legend. Themes are shared with *Understand*.
 * **Keep and share graphs:** you can save a graph's state to come back to later. You can also save the graph as PNG, JPG, SVG, Visio, DOT or PlantUML, copy it to the clipboard, or print it.
 * **Sync** keeps an open graph following the entity under your cursor.
-* **Whole-project graphs ask first.** A graph on the root of an architecture covers the whole project and can take minutes, so VS Code asks before it draws one. A sub-architecture draws in seconds.
+* **Whole-project graphs ask first.** A graph on the root of an architecture covers the whole project and can take minutes, so VS Code asks before it draws one. A graph on a sub-architecture covers less, so VS Code draws it without asking.
 * **Keyboard shortcuts in a graph tab:**
 
   | Keys (Windows and Linux) | Keys (macOS) | Action |
@@ -40,7 +40,14 @@ You can open *Understand*'s interactive graphs in an editor tab, next to your co
   | Ctrl+= / Ctrl+- | Cmd+= / Cmd+- | Zoom in / out |
   | Ctrl+S | Cmd+S | Save the graph as an image or file |
   | Ctrl+C | Cmd+C | Copy the graph image |
+  | Ctrl+F | Cmd+F | Find, or find the next match |
   | Ctrl+Shift+F | Cmd+Shift+F | Find the previous match |
+  | Ctrl+Z | Cmd+Z | Undo |
+  | Ctrl+Shift+Z or Ctrl+Y | Cmd+Shift+Z or Cmd+Y | Redo |
+  | Ctrl+A | Cmd+A | Select all |
+  | Delete | Delete | Hide the selected nodes |
+  | Arrow keys or W A S D | Arrow keys or W A S D | Scroll |
+  | Esc | Esc | Close menus and clear the search |
 
 ![A UML class diagram for one folder of the project](images/graph-uml.png)
 
@@ -50,10 +57,10 @@ You can open *Understand*'s interactive graphs in an editor tab, next to your co
 
 ![A CodeCheck violation in the editor, with its description and fixes, and the Violations view](images/violations.png)
 
-You can see problems as you write code: the errors and warnings that analysis finds, and the violations from the same CodeCheck configurations that your team runs in *Understand*. Analysis errors and warnings come with every license. CodeCheck violations need CodeCheck <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature">.
+You can see problems as you write code: the errors and warnings that analysis finds, and the violations from the same CodeCheck configurations that your team runs in *Understand*. Analysis errors and warnings come with every license *(next release)*. CodeCheck violations need CodeCheck <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature">.
 
 * **Problems appear where you work:** in the editor, in the Problems panel and in the Explorer. Each one has the severity that its check sets.
-* **The Violations view** has two sections. **Analysis** lists the analysis errors and warnings. **CodeCheck** lists every violation that the background checks found. You can group each section by file, check, severity or entity, and you can filter them to the current file.
+* **The Violations view** has two sections *(next release)*. **CodeCheck** lists the violations that the background checks found, and **Analysis** lists the analysis errors and warnings. Each section shows up to 20,000 rows and says *N of M (truncated)* when a project has more. You can group the view by file, check, severity or entity, and you can filter it to the current file.
 * **Act on a violation:** you can read the check's full description, apply a quick fix where one exists, or ignore the violation with a reason that your team can review.
 * **Standards** include MISRA, AUTOSAR, CERT and others, plus your own custom checks.
 * **Keep checks out** of third-party or generated code by excluding a file or folder from CodeCheck.
@@ -62,7 +69,7 @@ You can see problems as you write code: the errors and warnings that analysis fi
 ## Measure with metrics
 
 * **The Metrics view** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> shows the metrics for the current file, class or function as you move through the code.
-* You choose which metrics to show. Git history metrics are off by default so that large repositories stay fast.
+* You choose which metrics to show. Git history metrics are off by default *(next release)* so that large repositories stay fast.
 * You can copy a metric's name and value, or its API name for use in scripts.
 
 ![The Metrics view for the function under the cursor](images/metrics.png)
@@ -80,8 +87,8 @@ You can capture what you know about your code, right next to it.
 
 ## Ask AI
 
-* **AI Overview** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> explains the entity under your cursor in plain language.
-* **Chat** about your code with the AI provider that you choose. You can save the chat or copy it.
+* **AI Overview** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> explains the entity under your cursor in plain language. The view's title bar can switch it to generate an overview for every card it shows, as *Understand*'s window does; it waits for a click by default *(next release)*.
+* **Chat** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> about your code with the AI provider that you choose. You can save the chat or copy it.
 
 ## Analyze automatically
 
@@ -97,5 +104,5 @@ You can capture what you know about your code, right next to it.
 
 * **Explore in Understand** opens the current file in *Understand*. Use it for the full set of graphs, reports, metrics and the API.
 * **Shared project:** both tools read the same database, so they agree on references, violations, annotations and graph settings.
-* **API Info view** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> shows the current entity the way the [Python API](https://docs.scitools.com/manuals/python/) reads it. It helps when you write scripts and plugins.
-* **Containers and devcontainers:** you can give the extension a license code in its settings. It is released when the server stops.
+* **API Info view** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> shows the current entity the way the [Python API](https://docs.scitools.com/python/index.html) reads it. It helps when you write scripts and plugins.
+* **Containers and devcontainers:** you can give the extension a license code in its settings. The license is released when the server stops, and `understand.license.deregisterOnExit` also deregisters the container's installation.

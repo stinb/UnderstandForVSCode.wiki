@@ -30,9 +30,10 @@ The extension needs an *Understand* license. Which views you see depends on what
 
 ## Requirements
 
-* Windows 10 or later, macOS 14 or later, or Linux
+* An operating system that *Understand* supports. See [System requirements](https://docs.scitools.com/help/getting-started/supported-languages.html#operating-systems).
+* VS Code 1.85 or later
 * *Understand*, installed on the same machine
-* An *Understand* license that includes VS Code
+* An *Understand* license that includes the VS Code Plugin feature
 
 ## More
 
@@ -41,5 +42,5 @@ The extension needs an *Understand* license. Which views you see depends on what
 * **[Settings](Settings)**: every setting and what it does.
 * **[FAQ](FAQ)**: common questions and fixes.
 * **[Release notes](https://github.com/stinb/UnderstandForVSCode/blob/main/CHANGELOG.md)**: what changed in each version.
-* **[Supported languages](https://support.scitools.com/support/solutions/articles/70000582794-supported-languages)**
+* **[Supported languages](https://docs.scitools.com/help/getting-started/supported-languages.html#languages)**
 * **For developers:** [Building](Building-the-Extension) · [Configuring VS Code](Configuring-VS-Code) · [Publishing](Updating-the-VSIX)

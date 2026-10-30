@@ -4,7 +4,7 @@ If you install it while using it, you must restart the extensions.
 
 ### Install in GUI with the Marketplace
 
-1. Open the [extensions sidebar](https://code.visualstudio.com/docs/editor/extension-marketplace)
+1. Open the [extensions sidebar](https://code.visualstudio.com/docs/configure/extensions/extension-marketplace)
 2. Search for `scitools.understand`
 3. Click "Install"
 
@@ -21,4 +21,4 @@ The releases page can lag behind the Marketplace. The Marketplace always has the
 code --install-extension understand.vsix
 ```
 
-### [VSIX File Installation Documentation](https://code.visualstudio.com/docs/editor/extension-marketplace#_install-from-a-vsix)
+### [VSIX File Installation Documentation](https://code.visualstudio.com/docs/configure/extensions/extension-marketplace#_install-from-a-vsix)
