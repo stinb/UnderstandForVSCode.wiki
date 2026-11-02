@@ -29,6 +29,8 @@ You can open *Understand*'s interactive graphs in an editor tab, next to your co
 * **The Metrics Treemap** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> draws the project's files, classes or functions sized and colored by any two metrics.
 * **Plugin graphs** <img src="icons/lock.svg" width="14" height="14" alt="needs a license feature"> are the graph plugins that you've turned on in *Understand*. They appear in VS Code too.
 * **Explore the graph:** you can pan, zoom, search and select. You can expand or hide edges, highlight paths, and use the mini-map and the legend. Undo and Redo work too.
+* **Peek at a node:** with the toolbar's Peek on, a click on a node shows its source in the graph, with the node's own lines marked, and its Information or AI overview. A second click on the same node closes it.
+* **Source text is colored** as in *Understand*'s editor: comments green, and keywords, strings, numbers and preprocessor lines in VS Code's theme colors. A Control Flow graph shows the most text. Switching VS Code's theme recolors an open graph without redrawing it.
 * **Make the graph yours:** you can choose variants and options, and you can restyle the nodes and edges from the legend. Themes are shared with *Understand*.
 * **Keep and share graphs:** you can save a graph's state to come back to later. You can also save the graph as PNG, JPG, SVG, Visio, DOT or PlantUML, copy it to the clipboard, or print it.
 * **Sync** keeps an open graph following the entity under your cursor.

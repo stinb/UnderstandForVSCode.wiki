@@ -25,7 +25,7 @@ or
 make
 ```
 
-`make` doesn't rebuild the graph view (`res/views/graph.js`), so use `npm run build` after you change `src/graphView/`.
+`make` doesn't rebuild the graph view (`res/views/graph.js`) or the template rules (`res/views/templateRules.js`), so use `npm run build` after you change `src/graphView/` or `src/other/templateRules.ts`.
 
 Building results in a [.vsix file](https://code.visualstudio.com/api/working-with-extensions/publishing-extension), which is a zip archive of the bundled JavaScript and a few other files.
 
