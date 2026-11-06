@@ -62,7 +62,7 @@ or
 
 ## Translations
 
-Every string the extension shows goes through VS Code's localization: `package.nls.json` for `package.json`, and `l10n/bundle.l10n.json` for the TypeScript and the webview scripts. The translated files, `package.nls.<lang>.json` and `l10n/bundle.l10n.<lang>.json`, are seeded from *Understand*'s Qt translations:
+The extension's own text goes through VS Code's localization: `package.nls.json` for `package.json`, and `l10n/bundle.l10n.json` for the TypeScript and the webview scripts. Protocol values such as graph names, and the text the server sends, stay as they are. The translated files, `package.nls.<lang>.json` and `l10n/bundle.l10n.<lang>.json`, are seeded from *Understand*'s Qt translations:
 
 ```
 python -I scripts/l10n/seed_from_qt.py . <sti repository>
