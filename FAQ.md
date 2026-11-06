@@ -48,6 +48,9 @@ A graph on the root of an architecture includes every file, so VS Code asks befo
 
 The language server also writes serious errors to `userver.log` in *Understand*'s settings folder. On Windows, that's `%APPDATA%\SciTools\userver.log`.
 
+### The extension or the AI overviews are in the wrong language
+The extension follows VS Code's display language, which you set with *Configure Display Language* after installing that language's pack. Translations exist for Japanese and Simplified Chinese; a string without one stays English. The language server follows VS Code's language too, so AI overviews come back in it. In an English VS Code the server uses the system locale instead, so a Japanese Windows still gets Japanese overviews.
+
 ### How do I see every command?
 Open the Command Palette and type *Understand* to see the commands that apply right now. Others are in the right-click menus and the views' title bars. You can add your own keyboard shortcuts from the Command Palette.
 

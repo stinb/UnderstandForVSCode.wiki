@@ -59,3 +59,15 @@ make install
 or
 
 [Installing the Extension](https://github.com/stinb/UnderstandForVSCode/wiki/Installing-the-Extension)
+
+## Translations
+
+Every string the extension shows goes through VS Code's localization: `package.nls.json` for `package.json`, and `l10n/bundle.l10n.json` for the TypeScript and the webview scripts. The translated files, `package.nls.<lang>.json` and `l10n/bundle.l10n.<lang>.json`, are seeded from *Understand*'s Qt translations:
+
+```
+python -I scripts/l10n/seed_from_qt.py . <sti repository>
+```
+
+It also writes `l10n/untranslated.<lang>.txt`, the list for the translator. `l10n/README.md` has the details, including how to add a string.
+
+To see the extension in a language, `node test/l10n/run.js . <workspace> ja` downloads a VS Code, installs the language pack and runs the tests; with `UNDERSTAND_L10N_VISUAL=1` it also opens the views and screenshots them. Language packs are built per VS Code version, so the runner pins one, its fourth argument.

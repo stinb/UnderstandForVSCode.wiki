@@ -58,3 +58,5 @@ Every setting starts with `understand.`. To change one, open **File > Preference
 | `server.communicationProtocol` | Named Pipe | How VS Code talks to `userver`: **Named Pipe** or **TCP Socket**. |
 | `server.communicationTcpPort` | 6789 | The port to use with TCP Socket. |
 | `trace.server` | Off | Logs the messages between VS Code and `userver` in the Output panel's *Understand* channel. **Verbose** logs the most detail, which helps when you report a problem. |
+
+The server is started with `--locale` set to VS Code's display language when the extension has translations for that language. Otherwise it uses the system locale, as *Understand* does.
