@@ -70,4 +70,6 @@ python -I scripts/l10n/seed_from_qt.py . <sti repository>
 
 It also writes `l10n/untranslated.<lang>.txt`, the list for the translator. `l10n/README.md` has the details, including how to add a string.
 
+To add a language, create `package.nls.<lang>.json` and `l10n/bundle.l10n.<lang>.json` named after VS Code's language id, `ko` or `zh-tw` for example; VS Code finds them by that id. If *Understand* has translations for the language, add it to the `LANGS` table in `scripts/l10n/seed_from_qt.py` before seeding, and to run the language test for it add its Marketplace language pack to `PACKS` in `test/l10n/run.js`. The README's "Adding a language" section walks through it.
+
 To see the extension in a language, `node test/l10n/run.js . <workspace> ja` downloads a VS Code, installs the language pack and runs the tests; with `UNDERSTAND_L10N_VISUAL=1` it also opens the views and screenshots them. Language packs are built per VS Code version, so the runner pins one, its fourth argument.
