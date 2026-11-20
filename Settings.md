@@ -33,8 +33,26 @@ Every setting starts with `understand.`. To change one, open **File > Preference
 |---|---|---|
 | `hover` | none | Replaces the declaration at the top of the hover for a kind of entity. The comments and annotations still follow it. Each key is a kind filter, such as `Function` or `Python Function`. Each value is the text to show, which can use `{name}`, `{longname}`, `{kind}`, `{type}`, `{parameters}` and `{value}`. |
 | `violations.hover.detailedDescription` | on | Shows a check's detailed description when you hover over its violation. |
+| `inlayHints.types` | on | Shows the type after a declared name when the source leaves the type out, such as a C++ `auto` variable or a Rust `let`. Lines edited since the last analysis show no hint until the next one *(next release)*. |
+| `inlayHints.parameterNames` | on | Shows the parameter's name before each argument of a call, from the called function's own parameter list. An argument that already says the name gets none *(next release)*. |
 | `annotations.enabled` | on | Shows annotations everywhere in VS Code. Turning it off hides them but doesn't delete them. |
 | `annotations.gutterIcons` | on | Marks annotated lines in the gutter and on the scrollbar. |
+
+### Make inlay hints stand out
+
+Most themes draw inlay hints in a faint grey, so they can be hard to see. VS Code's own settings change how they look; the extension can't. These settings apply to every extension's hints. Add them to your User `settings.json`:
+
+```json
+"editor.inlayHints.padding": true,
+"workbench.colorCustomizations": {
+  "editorInlayHint.typeForeground": "#000000",
+  "editorInlayHint.typeBackground": "#ffd000",
+  "editorInlayHint.parameterForeground": "#000000",
+  "editorInlayHint.parameterBackground": "#40d0ff"
+}
+```
+
+This draws type hints in black on yellow and parameter names in black on blue, each in its own box. To show hints only while you hold <kbd>Ctrl</kbd>+<kbd>Alt</kbd>, set `editor.inlayHints.enabled` to `offUnlessPressed`.
 
 ## AI
 

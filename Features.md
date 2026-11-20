@@ -13,8 +13,10 @@ You can move through a large or unfamiliar codebase using *Understand*'s resolve
 * **Go to and peek at** definitions, declarations, type definitions, implementations and references.
 * **The References view** lists everything that refers to the entity under your cursor. You can pin entities to keep them in the view and dismiss the ones you've finished with. For a heavily used entity, each file shows how many references it has and lists them when you expand it *(next release)*.
 * **Hover** over a name to see its declaration, its comments and its annotations. You can change the declaration part for each kind of entity.
+* **Inlay hints** write the type after a declared name when the source leaves it out, such as a C++ `auto` variable, and the parameter's name before each argument of a call: `resize(width: 3, height: 4)`. Both come from *Understand*'s analysis, not from the text, and each has its own setting. If the hints are hard to see, you can make them stand out; see [Settings](Settings#make-inlay-hints-stand-out) *(next release)*.
 * **File badges** in the Explorer and on editor tabs show which files are analyzed, which need analysis, and which ones CodeCheck skips.
 ![A hover with the declaration, its comment and its AI overview](images/hover.png)
+![The inferred types after declared names and parameter names before arguments](images/inlay-hints.png)
 
 * **17+ languages** are supported, including C/C++, C#, Java, Python, Ada, Fortran, JOVIAL, Pascal, VHDL, Visual Basic and the web languages.
 
