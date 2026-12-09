@@ -2,6 +2,7 @@
 
 **Using the extension**
 * [Features](Features)
+* [Recent Improvements](Recent-Improvements)
 * [Licensing and Features](Licensing-and-Features)
 * [Settings](Settings)
 * [Installing the Extension](Installing-the-Extension)

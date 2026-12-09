@@ -18,7 +18,7 @@ The extension connects to *Understand*'s language server, which reads the same p
 | <img src="icons/ai.svg" width="20" height="20" alt=""> **[Ask AI](Features#ask-ai)** | You can get an AI overview of any entity, and you can chat about it with the AI provider you choose. |
 | <img src="icons/understand.svg" width="20" height="20" alt=""> **[Stay in sync](Features#work-alongside-understand)** | You can follow your cursor in an open graph, and you can open any file in *Understand* for the full experience. |
 
-See **[Features](Features)** for the full tour.
+See **[Features](Features)** for the full tour. See **[Recent Improvements](Recent-Improvements)** for what changed lately.
 
 ## Get started
 
